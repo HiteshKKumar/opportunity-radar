@@ -221,3 +221,43 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Opportunity Radar - Privacy and Security
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+secrets/
+*.pem
+*.key
+
+# Private infrastructure
+private/
+production/
+config/private/
+prompts/private/
+
+# Confidential data
+data/raw/
+data/private/
+data/master/
+reports/private/
+profiles/
+*.db
+*.sqlite
+*.sqlite3
+
+# Integration credentials
+google_credentials.json
+google_token.json
+changedetection_config.json
+
+# Logs and backups
+logs/
+backups/
+*.log
+
+# macOS system files
+.DS_Store
