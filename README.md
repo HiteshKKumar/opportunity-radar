@@ -6,6 +6,32 @@
 ![Version](https://img.shields.io/badge/Version-0.1.0-orange)
 ![Scope](https://img.shields.io/badge/Scope-Global-green)
 
+## Live Interactive Demo
+
+[![Launch Dashboard](https://img.shields.io/badge/Launch-Live_Dashboard-FF4B4B?logo=streamlit&logoColor=white)](https://global-opportunity-radar.streamlit.app/)
+
+Explore the interactive Opportunity Radar prototype:
+
+https://global-opportunity-radar.streamlit.app/
+
+### Implemented Demonstration Features
+
+- Rule-based opportunity filtering
+- Opportunity deduplication
+- Eligibility and funding assessment using predefined attributes
+- Search by opportunity title and organization
+- Geographic filtering
+- Opportunity classification
+- Interactive data visualization
+- CSV export
+- Automated Python unit tests
+- GitHub Actions continuous integration
+
+The public dashboard operates exclusively on synthetic
+demonstration data and does not access confidential
+production infrastructure or live recruitment listings.
+
+
 ## Overview
 
 Opportunity Radar is an AI-powered opportunity intelligence project designed to discover, monitor, verify, classify, and personalize academic, professional, research, and entrepreneurial opportunities worldwide.
