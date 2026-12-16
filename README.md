@@ -6,6 +6,8 @@
 ![Version](https://img.shields.io/badge/Version-0.1.0-orange)
 ![Scope](https://img.shields.io/badge/Scope-Global-green)
 
+[![Python Tests](https://github.com/HiteshKKumar/opportunity-radar/actions/workflows/tests.yml/badge.svg)](https://github.com/HiteshKKumar/opportunity-radar/actions/workflows/tests.yml)
+
 ## Live Interactive Demo
 
 [![Launch Dashboard](https://img.shields.io/badge/Launch-Live_Dashboard-FF4B4B?logo=streamlit&logoColor=white)](https://global-opportunity-radar.streamlit.app/)
